@@ -1,3 +1,7 @@
+# 12.0.2 (2026-12-17)
+
+- Update matrix-bot-sdk to `0.12.2`.
+
 # 12.0.1 (2026-09-24)
 
 ## Internal Changes
